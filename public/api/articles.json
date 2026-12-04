@@ -569,5 +569,23 @@
     ],
     "image": "septembre-2026/Screenshot_20260901-171703.webp",
     "order": 0
+  },
+  {
+    "id": "1796396000001",
+    "title": "Contemplation au Roc du Busatier",
+    "date": "2026-12-04",
+    "content": "Belle escapade de début décembre au Roc du Busatier, au-dessus des gorges de la Dordogne. Après un joli sentier en sous-bois tapissé de feuilles mortes dorées et baigné d'un soleil rasant, le belvédère s'ouvre d'un coup sur un panorama saisissant.\n\n### Un moment suspendu face aux gorges\n\nEn contrebas, le méandre de la Dordogne ressemble à un miroir sombre et immobile, encadré par les versants boisés aux dernières teintes rousses de l'automne. Nous sommes restés là un long moment, simplement en contemplation devant le calme de la vallée et les crêtes bleutées dans la lumière d'hiver.\n\n### Vaya au soleil\n\nBien perchée sur son rocher face au vide, Vaya a elle aussi pris le temps d'observer le paysage, avant de fermer doucement les yeux pour savourer la chaleur du soleil sur les feuilles sèches.",
+    "type": "decembre-2026",
+    "images": [
+      "roc-du-busatier/PXL_20261204_133708582.webp",
+      "roc-du-busatier/PXL_20261204_134937254.webp",
+      "roc-du-busatier/PXL_20261204_134947746.webp",
+      "roc-du-busatier/PXL_20261204_134957896.MP.webp",
+      "roc-du-busatier/PXL_20261204_135010352.webp",
+      "roc-du-busatier/PXL_20261204_140250610.webp",
+      "roc-du-busatier/vaya_roc_du_busatier.webp"
+    ],
+    "image": "roc-du-busatier/PXL_20261204_134957896.MP.webp",
+    "order": 0
   }
 ]

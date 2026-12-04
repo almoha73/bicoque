@@ -53,5 +53,10 @@
     "id": "septembre-2026",
     "name": "Septembre 2026",
     "order": 10
+  },
+  {
+    "id": "decembre-2026",
+    "name": "Décembre 2026",
+    "order": 11
   }
 ]

@@ -7,5 +7,6 @@
   { "name": "Servières-le-Château", "lat": 45.1347, "lon": 2.0346, "articles": ["1735820000001"] },
   { "name": "Gimel-les-Cascades", "lat": 45.2953, "lon": 1.8506, "articles": ["1736860000001"] },
   { "name": "Uzerche", "lat": 45.4244, "lon": 1.5636, "articles": ["1773954884161"] },
-  { "name": "Tours de Merle", "lat": 45.0656, "lon": 2.0617, "articles": ["1777200000001"] }
+  { "name": "Tours de Merle", "lat": 45.0656, "lon": 2.0617, "articles": ["1777200000001"] },
+  { "name": "Roc du Busatier", "lat": 45.2158, "lon": 2.0441, "articles": ["1796396000001"] }
 ]
