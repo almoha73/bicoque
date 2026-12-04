@@ -1,0 +1,57 @@
+[
+  {
+    "id": "mai-juillet-2025",
+    "name": "Mai-Juillet 2025 : L'achat et la première semaine",
+    "order": 0
+  },
+  {
+    "id": "aout-2025",
+    "name": "Août 2025",
+    "order": 1
+  },
+  {
+    "id": "septembre-octobre-2025",
+    "name": "Septembre-Octobre 2025",
+    "order": 2
+  },
+  {
+    "id": "novembre-decembre-2025",
+    "name": "Novembre-Décembre 2025",
+    "order": 3
+  },
+  {
+    "id": "janvier-2026",
+    "name": "Janvier 2026",
+    "order": 4
+  },
+  {
+    "id": "mars-2026",
+    "name": "Mars 2026",
+    "order": 5
+  },
+  {
+    "id": "avril-2026",
+    "name": "Avril 2026",
+    "order": 6
+  },
+  {
+    "id": "mai-2026",
+    "name": "Mai 2026",
+    "order": 7
+  },
+  {
+    "id": "juin-2026",
+    "name": "Juin 2026",
+    "order": 8
+  },
+  {
+    "id": "juillet-2026",
+    "name": "Juillet 2026",
+    "order": 9
+  },
+  {
+    "id": "septembre-2026",
+    "name": "Septembre 2026",
+    "order": 10
+  }
+]

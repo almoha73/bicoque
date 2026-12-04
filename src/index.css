@@ -1,0 +1,105 @@
+@import '@fontsource/caveat/latin-600.css';
+@import '@fontsource/caveat/latin-700.css';
+@import '@fontsource/lora/latin-400.css';
+@import '@fontsource/lora/latin-400-italic.css';
+@import '@fontsource/lora/latin-600.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-paper text-ink font-serif antialiased;
+    /* Grain de papier : bruit SVG très léger + vignettage doux */
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .23 0 0 0 0 .17 0 0 0 0 .11 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+      radial-gradient(ellipse at top, rgba(255,255,255,.55), transparent 60%);
+  }
+
+  ::selection {
+    @apply bg-ochre-light text-ink;
+  }
+}
+
+@layer components {
+  /* Photo façon polaroïd */
+  .polaroid {
+    @apply bg-white p-2 pb-9 shadow-photo transition-all duration-300;
+  }
+  .polaroid-sm {
+    @apply bg-white p-1.5 pb-6 shadow-photo transition-all duration-300;
+  }
+
+  /* Bout de scotch posé en haut d'une photo */
+  .tape {
+    @apply absolute -top-3 left-1/2 w-20 h-6 -translate-x-1/2 z-10 pointer-events-none;
+    background: rgba(243, 222, 160, .72);
+    box-shadow: 0 1px 2px rgba(58,44,29,.12);
+    clip-path: polygon(3% 0, 97% 4%, 100% 50%, 96% 100%, 4% 96%, 0 50%);
+  }
+
+  /* Tampon encreur pour les dates */
+  .stamp {
+    @apply inline-block border-2 border-rust text-rust font-serif font-semibold uppercase tracking-[.18em] text-[.7rem] px-2.5 py-1 rounded-sm;
+    box-shadow: inset 0 0 0 2px #f6eedc, inset 0 0 0 3px rgba(180,83,42,.55);
+    mix-blend-mode: multiply;
+  }
+
+  /* Feuille de carnet (lignes) */
+  .ruled {
+    background-color: #fffdf6;
+    background-image: repeating-linear-gradient(to bottom, transparent 0 31px, rgba(94,122,58,.18) 31px 32px);
+  }
+
+  /* Titre manuscrit souligné d'un trait de feutre */
+  .marker-underline {
+    background-image: linear-gradient(transparent 62%, rgba(243,213,138,.85) 62%, rgba(243,213,138,.85) 88%, transparent 88%);
+    @apply px-1 -mx-1;
+  }
+
+  .focus-ring {
+    @apply focus:outline-none focus-visible:ring-4 focus-visible:ring-ochre focus-visible:ring-offset-2 focus-visible:ring-offset-paper;
+  }
+}
+
+/* Animations */
+@keyframes fade-in-up {
+  0% { opacity: 0; transform: translateY(18px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes fade-in {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+@keyframes pin-drop {
+  0% { opacity: 0; transform: translateY(-14px); }
+  70% { transform: translateY(2px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(6deg); }
+}
+
+.animate-fade-in-up { animation: fade-in-up .6s ease-out both; }
+.animate-fade-in { animation: fade-in .4s ease-out both; }
+.animate-spin-slow { animation: spin-slow 3s linear infinite; }
+.animate-pin-drop { animation: pin-drop .5s ease-out both; }
+.animate-wiggle { animation: wiggle .5s ease-in-out 2; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

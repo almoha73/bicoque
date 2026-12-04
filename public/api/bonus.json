@@ -1,0 +1,16 @@
+[
+  {
+    "title": "O' Ruisseau",
+    "description": "Une chanson sur notre petit ruisseau préféré, où nous aimons tant nous promener avec Vaya",
+    "audio": "audio/o-ruisseau.mp3",
+    "icon": "🎵",
+    "credit": "Créé avec Suno AI"
+  },
+  {
+    "title": "Whispering Pines",
+    "description": "Les murmures des pins corréziens qui entourent la bicoque",
+    "audio": "audio/whispering-pines.mp3",
+    "icon": "🌲",
+    "credit": "Créé avec Suno AI"
+  }
+]
