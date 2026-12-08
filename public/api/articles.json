@@ -587,5 +587,19 @@
     ],
     "image": "roc-du-busatier/PXL_20261204_134957896.MP.webp",
     "order": 0
+  },
+  {
+    "id": "1796745600001",
+    "title": "Balade dans la brume autour de la bicoque",
+    "date": "2026-12-08",
+    "content": "Une belle boucle de 8,45 km (1h 58 et 130 m de dénivelé) en partant directement de la maison, entre petites routes tranquilles et chemins de forêt.\n\n### 0 °C et brume d'hiver\n\nMalgré le thermomètre scotché à 0 degré et la brume accrochée aux arbres, la balade était vraiment agréable. L'ambiance feutrée des sous-bois tapissés de feuilles mortes et le calme de la forêt ont un charme fou — et Vaya, bien au chaud dans son petit pull, a bravement ouvert la marche sur le chemin.\n\n### Dernier bol d'air avant le retour\n\nDemain, on rentre à Bordeaux… pas du tout envie de quitter la bicoque et ses sentiers !",
+    "type": "decembre-2026",
+    "images": [
+      "balade-decembre-2026/PXL_20261208_143735899.webp",
+      "balade-decembre-2026/PXL_20261208_144054105.webp",
+      "balade-decembre-2026/Screenshot_20261208-170222.webp"
+    ],
+    "image": "balade-decembre-2026/PXL_20261208_143735899.webp",
+    "order": 1
   }
 ]
