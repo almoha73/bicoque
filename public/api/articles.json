@@ -601,5 +601,39 @@
     ],
     "image": "balade-decembre-2026/PXL_20261208_143735899.webp",
     "order": 1
+  },
+  {
+    "id": "1797347700001",
+    "title": "Balade ensoleillée à Turenne",
+    "date": "2026-12-15",
+    "content": "Belle escapade d'après-midi dans la cité médiévale de Turenne, classée parmi les Plus Beaux Villages de France, sous un grand ciel bleu et une lumière rasante d'hiver qui faisait briller la pierre blonde et les toits d'ardoise.\n\n### Du bas du bourg jusqu'au pied du château\n\nAprès une vue d'ensemble sur le village perché et ses deux tours emblématiques — la Tour de César (XIIIᵉ siècle) et le Donjon ou Tour du Trésor (XIVᵉ siècle) — nous avons remonté les ruelles pavées depuis la Place de la Halle et le Bistrot de Turenne. En prenant de la hauteur, on croise de superbes demeures nobles à tourelles et toits pentus jusqu'à arriver sous la falaise du château et devant la maison à colombages en encorbellement de La Gargouille de Turenne.\n\n### Sous la falaise, porte fortifiée et ruelles en descente\n\nLe retour par le chemin au ras du rocher offre de beaux dégagements sur les collines corréziennes avant de passer sous une porte fortifiée voûtée cadrant parfaitement une tourelle et la vallée au loin. Descente pleine de charme par un pontet en bois et des ruelles étroites aux volets anciens, pour finir dans les prés en contrebas avec un dernier regard sur toute la crête fortifiée baignée de soleil.",
+    "type": "decembre-2026",
+    "images": [
+      "turenne/PXL_20261215_135531047~2.webp",
+      "turenne/PXL_20261215_135539048~2.webp",
+      "turenne/PXL_20261215_135907684~2.webp",
+      "turenne/PXL_20261215_135913443.webp",
+      "turenne/PXL_20261215_140011396~2.webp",
+      "turenne/PXL_20261215_140016509~2.webp",
+      "turenne/PXL_20261215_140143561~2.webp",
+      "turenne/PXL_20261215_140155378.MP~2.webp",
+      "turenne/PXL_20261215_141045151.webp",
+      "turenne/PXL_20261215_141210465.webp",
+      "turenne/PXL_20261215_141345062.webp",
+      "turenne/PXL_20261215_141933623.webp",
+      "turenne/PXL_20261215_142028064.webp",
+      "turenne/PXL_20261215_142345958.webp",
+      "turenne/PXL_20261215_142431203.webp",
+      "turenne/PXL_20261215_142615374.webp",
+      "turenne/PXL_20261215_142655196.webp",
+      "turenne/PXL_20261215_143105189.webp",
+      "turenne/PXL_20261215_143130324.webp",
+      "turenne/PXL_20261215_143423614~2.webp",
+      "turenne/PXL_20261215_143544036.webp",
+      "turenne/PXL_20261215_143934773~2.webp",
+      "turenne/PXL_20261215_143943083.webp"
+    ],
+    "image": "turenne/PXL_20261215_135539048~2.webp",
+    "order": 2
   }
 ]

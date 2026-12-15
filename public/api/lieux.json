@@ -8,5 +8,6 @@
   { "name": "Gimel-les-Cascades", "lat": 45.2953, "lon": 1.8506, "articles": ["1736860000001"] },
   { "name": "Uzerche", "lat": 45.4244, "lon": 1.5636, "articles": ["1773954884161"] },
   { "name": "Tours de Merle", "lat": 45.0656, "lon": 2.0617, "articles": ["1777200000001"] },
-  { "name": "Roc du Busatier", "lat": 45.2158, "lon": 2.0441, "articles": ["1796396000001"] }
+  { "name": "Roc du Busatier", "lat": 45.2158, "lon": 2.0441, "articles": ["1796396000001"] },
+  { "name": "Turenne", "lat": 45.0550, "lon": 1.5831, "articles": ["1797347700001"] }
 ]
