@@ -2,7 +2,7 @@
 // - Pages et données JSON : réseau d'abord (pour voir les nouveaux articles), cache en secours hors ligne
 // - Code (assets/), vignettes, photos, icônes : cache d'abord, mis en cache au fil de la consultation
 // Incrémenter VERSION pour forcer le nettoyage des anciens caches.
-const VERSION = 'v2'
+const VERSION = 'v3'
 const SHELL_CACHE = `bicoque-shell-${VERSION}`
 const MEDIA_CACHE = `bicoque-media-${VERSION}`
 const PRECACHE = [
